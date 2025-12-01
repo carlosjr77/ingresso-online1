@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Pass Acesso</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de Navegação Superior -->
+    <header class="navbar">
+        <div class="logo">Premier Pass Acesso</div>
+        <nav>
+            <ul>
+                <li><a href="#">Criar evento</a></li>
+                <li><a href="#" class="btn-login">Fazer Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Principal de Conteúdo -->
+    <main class="main-content-container">
+        
+        <!-- Barra Lateral de Login Simulada -->
+        <aside class="sidebar-login">
+            <p>Faça login ou crie sua conta para uma experiência completa.</p>
+            <button class="btn-google-login">G Faça login com o Google</button>
+            <div class="user-profile-simulated">
+                <p><strong>Carlos Junior</strong></p>
+                <small>carlosjunior12@gmail.com</small>
+            </div>
+            <a href="#" class="link-sair">Sair da conta</a>
+        </aside>
+
+        <!-- Área Central de Eventos -->
+        <section class="events-area">
+            
+            <!-- Barra de Pesquisa Proeminente -->
+            <div class="search-section">
+                <h1>Buscar experiências</h1>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Qualquer lugar, Esportes, Festas e Shows...">
+                    <button onclick="simulateSearch()">Procurar</button>
+                </div>
+            </div>
+
+            <!-- Navegação de Categorias (Filtros) -->
+            <div class="category-nav">
+                <button class="category-btn active">Qualquer lugar</button>
+                <button class="category-btn">Esportes</button>
+                <button class="category-btn">Stand Up Comedy</button>
+                <button class="category-btn">Festas e Shows</button>
+            </div>
+
+            <h2>Eventos em Destaque</h2>
+
+            <!-- Contêiner do Slider de Eventos -->
+            <div class="slider-container">
+                <button class="nav-arrow left-arrow" onclick="scrollSlider(-1)">&#10094;</button>
+                <div class="event-slider" id="eventSlider">
+                    <!-- EVENTOS DINÂMICOS SERÃO INSERIDOS AQUI PELO JS -->
+                </div>
+                <button class="nav-arrow right-arrow" onclick="scrollSlider(1)">&#10095;</button>
+            </div>
+
+            <h2>Explore nossas coleções</h2>
+            <!-- A listagem abaixo com as novas imagens -->
+             <div class="event-list-grid" id="exploreEventsGrid">
+                <!-- EVENTOS DINÂMICOS SERÃO INSERIDOS AQUI PELO JS -->
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Botão Flutuante de IA -->
+    <button class="ai-help-button" onclick="alert('Olá! Sou a Maia, sua assistente virtual. Como posso te ajudar com os ingressos hoje?')">
+        <span class="ai-icon">♀️</span> Chat Maia
+    </button>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Premier Pass Acesso. Termos & Políticas | Ajuda</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

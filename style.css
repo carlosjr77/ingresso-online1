@@ -1,0 +1,308 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff; /* Fundo branco */
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Layout Principal --- */
+.main-content-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+}
+
+.events-area {
+    flex-grow: 1;
+    padding-right: 40px; /* Espaço entre o conteúdo e a sidebar */
+}
+
+/* --- Barra de Navegação --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 1rem 5%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #3b5998; /* Azul Premier Pass */
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.btn-login {
+    background-color: #3b5998;
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* --- Barra Lateral de Login --- */
+.sidebar-login {
+    width: 280px;
+    padding: 20px;
+    background: #f4f6f8;
+    border-radius: 5px;
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar-login p {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.btn-google-login {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.user-profile-simulated {
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+.link-sair {
+    color: #3b5998;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    display: block;
+}
+
+
+/* --- Área de Pesquisa Central --- */
+.search-section {
+    margin-bottom: 30px;
+}
+
+.search-section h1 {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.search-bar {
+    display: flex;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-bar input {
+    padding: 15px 20px;
+    flex-grow: 1;
+    border: 1px solid #ddd;
+    border-right: none;
+    font-size: 1rem;
+}
+
+.search-bar button {
+    background-color: #ff5722; /* Laranja Destaque */
+    color: #fff;
+    padding: 0 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* --- Navegação de Categorias --- */
+.category-nav {
+    margin-bottom: 40px;
+}
+
+.category-btn {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.category-btn.active {
+    background-color: #f4f6f8;
+    font-weight: 600;
+    border-color: #f4f6f8;
+}
+
+/* --- Slider de Eventos --- */
+.slider-container {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.event-slider {
+    display: flex;
+    overflow-x: scroll; /* Habilita a rolagem horizontal nativa */
+    scroll-behavior: smooth; /* Rolagem suave */
+    gap: 20px;
+    padding-bottom: 10px; /* Espaço para a barra de rolagem */
+}
+
+/* Esconde a barra de rolagem para um visual mais limpo (opcional) */
+.event-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.event-slider {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+
+.event-card-highlight {
+    position: relative;
+    min-width: 400px; /* Largura fixa para cada card no slider */
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.event-card-highlight img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem preencha o espaço */
+    display: block;
+}
+
+.card-info-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+    color: #fff;
+    padding: 20px;
+}
+
+.card-info-overlay h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.card-info-overlay p {
+    font-size: 0.9rem;
+}
+
+.card-info-overlay span {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+/* Setas de Navegação (Posicionamento absoluto sobre o slider) */
+.nav-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.nav-arrow:hover {
+    opacity: 1;
+}
+
+.left-arrow {
+    left: -10px;
+}
+
+.right-arrow {
+    right: -10px;
+}
+
+/* --- Listagem normal (abaixo do slider) --- */
+.event-list-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+/* --- Rodapé --- */
+footer {
+    background-color: #fff;
+    color: #777;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+    font-size: 0.8rem;
+    border-top: 1px solid #ddd;
+}
+
+/* --- Botão Flutuante de Ajuda da IA --- */
+.ai-help-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ff5722; /* Laranja para destaque */
+    color: white;
+    border: none;
+    border-radius: 30px; /* Formato de pílula/bolha */
+    padding: 15px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 87, 34, 0.4);
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.ai-help-button:hover {
+    background-color: #e64a19;
+}
+
+.ai-icon {
+    font-size: 1.2rem;
+    margin-right: 10px;
+}

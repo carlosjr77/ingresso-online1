@@ -1,0 +1,53 @@
+{
+  "featuredEvents": [
+    {
+      "id": 1,
+      "title": "SAMBA SUNSET",
+      "subtitle": "CURTIÇÃO E SAMBA GARANTIDOS",
+      "dateLocation": "20 JAN | BEIRA MAR",
+      "imageSrc": "sunset.png"
+    },
+    {
+      "id": 2,
+      "title": "SUMMER PARTY ALL NIGHT",
+      "subtitle": "MÚSICA ELETRÔNICA E CHILL",
+      "dateLocation": "21 JAN | PISCINA",
+      "imageSrc": "sunset2.png"
+    },
+    {
+      "id": 3,
+      "title": "HAPPY HOUR SUNSET",
+      "subtitle": "DRINKS E MÚSICA AO VIVO",
+      "dateLocation": "22 JAN | ROOFTOP",
+      "imageSrc": "sunset3.png"
+    }
+  ],
+  "exploreEvents": [
+    {
+      "id": 4,
+      "title": "REVEILLON PRIME",
+      "subtitle": "FESTA PRIVADA DE FIM DE ANO",
+      "dateLocation": "31 DEZ | OPEN BAR PREMIUM",
+      "imageSrc": "sunset4.png"
+    },
+    {
+      "id": 5,
+      "title": "FESTIVAL DE INVERNO",
+      "subtitle": "GASTRONOMIA E MÚSICA",
+      "dateLocation": "15 JUL | MONTANHAS",
+      "imageSrc": "sunset5.png"
+    },
+    {
+      "id": 6,
+      "title": "CARNAVAL VIP LOUNGE",
+      "subtitle": "ACESSO EXCLUSIVO AO CAMAROTE",
+      "dateLocation": "10 FEV | SAMBODROMO",
+      "imageSrc": "sunset6.png"
+    }
+  ],
+  "dependencies": {
+    "next": "^16.0.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
